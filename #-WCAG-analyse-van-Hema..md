@@ -1,4 +1,4 @@
-# WCAG analyse van Hema.
+
 Ik heb de website van hema getest en deze is niet goed genoeg met een score van 69.<br>
 Ik koos voor de Hema omdat ik daar werk en benieuwd was hoe goed onze website is.<br><br>
 
